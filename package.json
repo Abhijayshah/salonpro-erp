@@ -1,0 +1,27 @@
+{
+  "name": "salon-pro-saas",
+  "version": "1.0.0",
+  "description": "Complete Salon ERP + POS + CRM SaaS Platform",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:electron": "cd electron-app && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "docker:up": "docker-compose up -d --build",
+    "docker:down": "docker-compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  },
+  "keywords": [
+    "salon",
+    "pos",
+    "erp",
+    "saas"
+  ],
+  "author": "",
+  "license": "ISC"
+}
